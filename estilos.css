@@ -22,3 +22,17 @@
 .sheet .diagrama{display:block;margin:16px 0;padding:12px;background:#f0f6f2;border:1px solid #d5e3da;border-radius:8px}
 .diagrama img{display:block;width:min(100%,360px);height:auto;margin:auto}
 .diagrama figcaption{margin-top:8px;color:#3c5750;font:600 13px/1.4 inherit;font-family:inherit;font-size:13px;letter-spacing:normal}
+
+.vistas{display:flex;gap:6px;margin:18px 0 0;border-bottom:1px solid var(--line)}
+.vistas a{padding:10px 14px;text-decoration:none;color:var(--muted);font-weight:650;border-bottom:3px solid transparent}
+.vistas a[aria-current=page]{border-color:#337359;color:var(--ink)}
+.guia{max-width:820px;margin:24px auto}
+.guia label{display:block;margin:15px 0 5px;font-weight:650}
+.guia select{width:100%;min-height:44px;color:var(--ink);font:inherit;border:1px solid var(--line);border-radius:7px;background:white;padding:6px}
+#lineas{padding:12px 10px 12px 3em;background:#172f43;color:#edf6f2;border-radius:8px}
+#lineas li{padding:3px 6px;font:14px/1.55 Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+#lineas li.actual{border-radius:4px;background:#c5ecd1;color:#142f26}
+#lectura{background:#f2f6f2;padding:14px;border-radius:7px}
+#estado{display:block;margin-top:8px;overflow-wrap:anywhere}
+.guia .acciones{margin-top:16px;justify-content:space-between}
+.guia button:disabled{opacity:.5;cursor:default}
