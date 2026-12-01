@@ -18,3 +18,7 @@
 #compartir{background:var(--ink);color:white}
 #mensaje{width:min(1100px,90%);margin:12px auto;padding:12px 16px;background:#e4f2e7;overflow-wrap:anywhere;border-radius:8px}
 @media(max-width:480px){.brand small,.brand span{display:none}.bar nav button{font-size:14px}.hero{padding:20px}.hero figure{display:none}.acciones button{flex:1 1 130px}.sheet,.choice span{overflow-wrap:anywhere}}
+
+.sheet .diagrama{display:block;margin:16px 0;padding:12px;background:#f0f6f2;border:1px solid #d5e3da;border-radius:8px}
+.diagrama img{display:block;width:min(100%,360px);height:auto;margin:auto}
+.diagrama figcaption{margin-top:8px;color:#3c5750;font:600 13px/1.4 inherit;font-family:inherit;font-size:13px;letter-spacing:normal}

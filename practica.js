@@ -93,7 +93,8 @@ byId('volver').onclick=()=>{
 };
 function question(){
   const idx=answers.length, q=set[idx];
-  panel.innerHTML='<article class="sheet"><div class="meta"><span>'+escapeText(label)+'</span><span>'+(idx+1)+' / '+set.length+'</span></div><progress aria-label="Preguntas contestadas" value="'+idx+'" max="'+set.length+'"></progress><h2 tabindex="-1">'+escapeText(q.title)+'</h2><p>'+escapeText(q.context)+'</p>'+(q.code?'<pre>'+escapeText(q.code)+'</pre>':'')+
+  panel.innerHTML='<article class="sheet"><div class="meta"><span>'+escapeText(label)+'</span><span>'+(idx+1)+' / '+set.length+'</span></div><progress aria-label="Preguntas contestadas" value="'+idx+'" max="'+set.length+'"></progress><h2 tabindex="-1">'+escapeText(q.title)+'</h2><p>'+escapeText(q.context)+'</p>'+
+  (q.imagen ? '<figure class="diagrama"><img src="diagramas/'+escapeText(q.imagen.archivo)+'.svg" alt="'+escapeText(q.imagen.alt)+'"><figcaption>'+escapeText(q.imagen.pie)+'</figcaption></figure>' : '')+(q.code?'<pre>'+escapeText(q.code)+'</pre>':'')+
   (/\b(Nodo|Arbol|D)\b/.test(q.code)?'<details><summary>Definiciones de nodos</summary><pre>struct Nodo { int valor; Nodo* sig; };\nstruct D { int valor; D* ant; D* sig; };\nstruct Arbol { int v; Arbol* izq; Arbol* der; };</pre></details>':'')+
   '<h3>'+escapeText(q.q)+'</h3><div id="choices"></div><div id="feedback" role="status"></div></article>';
   q.opts.forEach((opt,i)=>{

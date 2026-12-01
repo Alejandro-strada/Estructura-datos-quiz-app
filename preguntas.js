@@ -417,7 +417,12 @@ const preguntas = [
       "7 4"
     ],
     "a": 3,
-    "why": "La cadena final comienza en c y continúa por b y a."
+    "why": "La cadena final comienza en c y continúa por b y a.",
+    "imagen": {
+      "archivo": "lista-simple",
+      "pie": "Antes de invertir los enlaces",
+      "alt": "actual apunta a a. La cadena inicial es a(1), b(4), c(7) y termina en nullptr."
+    }
   },
   {
     "topic": 2,
@@ -477,7 +482,12 @@ const preguntas = [
       "8"
     ],
     "a": 0,
-    "why": "El enlace hacia delante omite b, pero c.ant todavía apunta a b."
+    "why": "El enlace hacia delante omite b, pero c.ant todavía apunta a b.",
+    "imagen": {
+      "archivo": "lista-doble",
+      "pie": "Antes de modificar a.sig",
+      "alt": "La lista inicial conecta a(2), b(5) y c(8) en ambos sentidos."
+    }
   },
   {
     "topic": 2,
@@ -492,7 +502,12 @@ const preguntas = [
       "a.ant = &c;"
     ],
     "a": 0,
-    "why": "El sucesor de b debe apuntar hacia atrás al predecesor de b."
+    "why": "El sucesor de b debe apuntar hacia atrás al predecesor de b.",
+    "imagen": {
+      "archivo": "lista-doble",
+      "pie": "Antes de modificar a.sig",
+      "alt": "La lista inicial conecta a(2), b(5) y c(8) en ambos sentidos."
+    }
   },
   {
     "topic": 2,
@@ -597,7 +612,12 @@ const preguntas = [
       "4 8"
     ],
     "a": 2,
-    "why": "Sale 4. El 6 entra en la celda 3 y el 8 en la celda 0."
+    "why": "Sale 4. El 6 entra en la celda 3 y el 8 en la celda 0.",
+    "imagen": {
+      "archivo": "fila-circular",
+      "pie": "Índices antes de la primera extracción",
+      "alt": "Los índices 0, 1 y 2 contienen 4, 7 y 9. Frente está en 0 y fin en 3, una celda libre. Después de 3 sigue 0."
+    }
   },
   {
     "topic": 3,
@@ -1017,7 +1037,12 @@ const preguntas = [
       "8 3 6"
     ],
     "a": 0,
-    "why": "La condición detiene el ciclo en el nodo 6 antes de imprimirlo."
+    "why": "La condición detiene el ciclo en el nodo 6 antes de imprimirlo.",
+    "imagen": {
+      "archivo": "bst",
+      "pie": "Árbol inicial",
+      "alt": "Raíz 8. Sus hijos son 3 y 12. El 3 tiene hijos 1 y 6. El 12 tiene hijo izquierdo 10."
+    }
   },
   {
     "topic": 4,
@@ -1032,7 +1057,12 @@ const preguntas = [
       "6"
     ],
     "a": 1,
-    "why": "El sucesor es el menor valor del subárbol derecho. Se llega bajando de 12 a 10."
+    "why": "El sucesor es el menor valor del subárbol derecho. Se llega bajando de 12 a 10.",
+    "imagen": {
+      "archivo": "bst",
+      "pie": "Árbol inicial",
+      "alt": "Raíz 8. Sus hijos son 3 y 12. El 3 tiene hijos 1 y 6. El 12 tiene hijo izquierdo 10."
+    }
   },
   {
     "topic": 4,
@@ -1047,7 +1077,12 @@ const preguntas = [
       "Hijo izquierdo de 6"
     ],
     "a": 1,
-    "why": "La ruta de inserción es 8, 3, 6 y luego el enlace derecho vacío."
+    "why": "La ruta de inserción es 8, 3, 6 y luego el enlace derecho vacío.",
+    "imagen": {
+      "archivo": "bst",
+      "pie": "Árbol inicial",
+      "alt": "Raíz 8. Sus hijos son 3 y 12. El 3 tiene hijos 1 y 6. El 12 tiene hijo izquierdo 10."
+    }
   },
   {
     "topic": 4,
@@ -1092,7 +1127,12 @@ const preguntas = [
       "[17,12,18,4,7,15]"
     ],
     "a": 1,
-    "why": "El índice 5 tiene padre 2, con valor 15. El 17 sube una vez y se detiene debajo de 18."
+    "why": "El índice 5 tiene padre 2, con valor 15. El 17 sube una vez y se detiene debajo de 18.",
+    "imagen": {
+      "archivo": "heap",
+      "pie": "Max-heap antes de insertar 17",
+      "alt": "Raíz 18, con hijos 12 y 15. Los hijos de 12 son 4 y 7."
+    }
   },
   {
     "topic": 5,
@@ -1227,7 +1267,12 @@ const preguntas = [
       "0 2 1 4 3"
     ],
     "a": 3,
-    "why": "El 0 encola 2 y 1. Al procesar 2 se encolan 4 y 3. El 1 encuentra a 3 ya marcado."
+    "why": "El 0 encola 2 y 1. Al procesar 2 se encolan 4 y 3. El 1 encuentra a 3 ya marcado.",
+    "imagen": {
+      "archivo": "recorridos",
+      "pie": "Grafo dirigido · sigue el orden de vecinos del código",
+      "alt": "Desde 0 salen arcos hacia 2 y 1. Desde 2 salen hacia 4 y 3. Desde 1 sale uno hacia 3."
+    }
   },
   {
     "topic": 5,
@@ -1242,7 +1287,12 @@ const preguntas = [
       "0 2 3 4 1"
     ],
     "a": 2,
-    "why": "Desde 2 se exploran primero 4 y después 3. El recorrido vuelve a 0 antes de visitar 1."
+    "why": "Desde 2 se exploran primero 4 y después 3. El recorrido vuelve a 0 antes de visitar 1.",
+    "imagen": {
+      "archivo": "recorridos",
+      "pie": "Grafo dirigido · sigue el orden de vecinos del código",
+      "alt": "Desde 0 salen arcos hacia 2 y 1. Desde 2 salen hacia 4 y 3. Desde 1 sale uno hacia 3."
+    }
   },
   {
     "topic": 5,
@@ -1272,7 +1322,12 @@ const preguntas = [
       "1 0 3 2"
     ],
     "a": 1,
-    "why": "2 necesita que salgan ambos predecesores. Después 2 libera a 3."
+    "why": "2 necesita que salgan ambos predecesores. Después 2 libera a 3.",
+    "imagen": {
+      "archivo": "dependencias",
+      "pie": "Arcos del grafo original",
+      "alt": "Los vértices 0 y 1 apuntan al 2. El vértice 2 apunta al 3."
+    }
   },
   {
     "topic": 5,
@@ -1287,7 +1342,12 @@ const preguntas = [
       "2 y 3"
     ],
     "a": 3,
-    "why": "2 y 3 pasan a alcanzarse en ambos sentidos. Kahn ya no puede emitir esos dos vértices."
+    "why": "2 y 3 pasan a alcanzarse en ambos sentidos. Kahn ya no puede emitir esos dos vértices.",
+    "imagen": {
+      "archivo": "dependencias",
+      "pie": "Arcos del grafo original",
+      "alt": "Los vértices 0 y 1 apuntan al 2. El vértice 2 apunta al 3."
+    }
   },
   {
     "topic": 5,

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 154"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#486c73"/></marker></defs>
+<line x1="145.20764443480192" y1="34.25603319187068" x2="101.43595062799788" y2="64.60440756458814" stroke="#486c73" stroke-width="2"/>
+<line x1="174.79235556519808" y1="34.25603319187068" x2="218.56404937200213" y2="64.60440756458814" stroke="#486c73" stroke-width="2"/>
+<line x1="75.07736922213523" y1="91.01803577190343" x2="59.02514530873863" y2="115.31329358677397" stroke="#486c73" stroke-width="2"/>
+<line x1="94.92263077786477" y1="91.01803577190343" x2="110.97485469126137" y2="115.31329358677397" stroke="#486c73" stroke-width="2"/>
+<circle cx="160" cy="24" r="17" fill="#def1e6" stroke="#39665c" stroke-width="2"/><text x="160" y="29" text-anchor="middle" font-family="monospace" font-size="16" fill="#172c41">18</text>
+<circle cx="85" cy="76" r="17" fill="#def1e6" stroke="#39665c" stroke-width="2"/><text x="85" y="81" text-anchor="middle" font-family="monospace" font-size="16" fill="#172c41">12</text>
+<circle cx="235" cy="76" r="17" fill="#def1e6" stroke="#39665c" stroke-width="2"/><text x="235" y="81" text-anchor="middle" font-family="monospace" font-size="16" fill="#172c41">15</text>
+<circle cx="48" cy="132" r="17" fill="#def1e6" stroke="#39665c" stroke-width="2"/><text x="48" y="137" text-anchor="middle" font-family="monospace" font-size="16" fill="#172c41">4</text>
+<circle cx="122" cy="132" r="17" fill="#def1e6" stroke="#39665c" stroke-width="2"/><text x="122" y="137" text-anchor="middle" font-family="monospace" font-size="16" fill="#172c41">7</text>
+</svg>
