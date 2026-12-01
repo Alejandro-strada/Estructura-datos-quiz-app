@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#152f47"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="nodo-180.png"><link rel="icon" href="nodo-192.png"><script defer src="movil.js"></script><title>Nodo · Estructuras de datos</title><link rel="stylesheet" href="estilos.css"><script defer src="preguntas.js"></script><script defer src="practica.js"></script></head>
+<body><header><div class="bar"><a href="index.html" class="brand" aria-label="Nodo, inicio"><b class="logo">{ }</b>Nodo<span>/</span><small>Aula de práctica</small></a><nav aria-label="Aplicación"><button id="instalar">Instalar app</button><button id="compartir">Compartir</button></nav></div></header>
+<div id="mensaje" role="status" hidden></div><main id="main"><section id="inicio"><div class="hero"><div class="heroText"><div class="kicker"><i></i> PREPARACIÓN DE EXAMEN</div><h1>Estructuras<br>de datos<span>.</span></h1><p>Practica los cinco temas del examen con preguntas de teoría y ejercicios en C++.</p><form id="config">
+<label for="modo">Cuestionario</label>
+<select id="modo"><option value="0">Práctica mixta · cinco temas</option></select>
+<label for="cantidad">Cantidad de preguntas <span id="limite"></span></label>
+<input type="number" id="cantidad" min="1" step="1" required value="10" inputmode="numeric">
+<div class="acciones"><button class="primary" id="mixto">Iniciar práctica →</button><button class="secondary" id="revolver" type="button">Revolver preguntas</button></div>
+<small id="aviso" role="status"></small>
+</form></div><figure><canvas id="tree" width="780" height="490" role="img" aria-label="Árbol binario de búsqueda con raíz 42 e hijos 18 y 64"></canvas><figcaption>ÁRBOL BINARIO DE BÚSQUEDA</figcaption></figure></div>
+<div class="catalog"><div class="sectionTitle"><h2>Práctica por tema</h2><span>Banco de 93 preguntas</span></div><div id="temas"></div></div></section>
+<section id="sesion" hidden><button class="back" id="volver">← Volver al temario</button><div id="panel"></div></section></main>
+<footer><b>Nodo</b><span>Cuaderno de estructuras de datos</span></footer></body></html>
